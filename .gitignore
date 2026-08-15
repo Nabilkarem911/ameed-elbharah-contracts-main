@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.local
+*.log
+coverage
+prisma/migrations/.snap
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
